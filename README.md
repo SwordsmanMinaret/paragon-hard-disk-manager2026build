@@ -7,7 +7,7 @@
 The software allows users to organize storage devices, resize and merge partitions, clone entire drives and migrate Windows installations to new hardware. It also provides recovery tools for restoring system functionality and protecting important files against unexpected failures.
 
 ---
-[![ ](https://img.shields.io/badge/%E2%AC%87-Download-00AEEF?style=for-the-badge)](#)
+[![ ](https://img.shields.io/badge/%E2%AC%87-Download-00AEEF?style=for-the-badge)](../../releases/latest))
 
 
 ### Key Features
